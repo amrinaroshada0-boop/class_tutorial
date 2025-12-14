@@ -1,0 +1,19 @@
+a:link
+{
+	color: darkred;
+	background-color: transparent;
+	text-decoration: none;
+}
+a:visited
+{
+	color: darkred;
+	background-color: brown;
+	text-decoration: underline;
+}
+table, tr, th, td
+{
+	color: darkred;
+	border: 2px solid darkred;
+	border-collapse: collapse;
+	text-align: center;
+}
